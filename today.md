@@ -1,5 +1,5 @@
-# 每日安全资讯（2026-12-09）
+# 每日安全资讯（2026-12-10）
 
-- 先知安全技术社区
-  - [CVE-2026-145654：把用户名改成 anonymous，Obot 就把别人的 MCP 工具交了出来](https://xz.aliyun.com/news/93626)
-  - [【应急案例】某企业被AI盗走数百万元人民币](https://xz.aliyun.com/news/93625)
+- TVN (Taiwan Vulnerability Note) 漏洞公告 - TWCERT/CC台灣電腦網路危機處理暨協調中心|企業資安通報協處|資安情資分享|漏洞通報|資安聯盟|資安電子報
+  - [奇勤科技｜CI-T10自動追蹤PTZ會議攝影機 - Initialization of a Resource with an Insecure Default](https://www.twcert.org.tw/tw/cp-132-11543-34842-1.html)
+  - [中華電信｜HiCOS PKI Smart Card - OS Command Injection](https://www.twcert.org.tw/tw/cp-132-11532-0b727-1.html)
