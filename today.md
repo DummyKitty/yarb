@@ -1,6 +1,5 @@
-# 每日安全资讯（2026-12-15）
+# 每日安全资讯（2026-12-16）
 
-- 先知安全技术社区
-  - [TongWeb 7.0.4.3 EJB反序列化与HttpInvoker远程调用RCE漏洞分析](https://xz.aliyun.com/news/93674)
-  - [基于 Go 的终端应急响应分析平台设计与实现](https://xz.aliyun.com/news/93640)
-  - [基于多级证据链的暴露面资产测绘工具 CyberCensus 设计与实现](https://xz.aliyun.com/news/93468)
+- TVN (Taiwan Vulnerability Note) 漏洞公告 - TWCERT/CC台灣電腦網路危機處理暨協調中心|企業資安通報協處|資安情資分享|漏洞通報|資安聯盟|資安電子報
+  - [鼎新數智｜EasyFlow GP - SQL Injection](https://www.twcert.org.tw/tw/cp-132-11589-aa3fd-1.html)
+  - [鼎新數智｜EasyFlow .NET - 存在7個漏洞](https://www.twcert.org.tw/tw/cp-132-11587-4599d-1.html)
